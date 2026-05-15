@@ -1,0 +1,58 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-bg",
+      "description": "Breathtaking mountain lake view",
+      "imageUrl": "https://picsum.photos/seed/hero/1920/1080",
+      "imageHint": "mountain lake"
+    },
+    {
+      "id": "bali",
+      "description": "Bali tropical beach and temples",
+      "imageUrl": "https://picsum.photos/seed/bali/800/600",
+      "imageHint": "bali beach"
+    },
+    {
+      "id": "switzerland",
+      "description": "Swiss alps winter wonderland",
+      "imageUrl": "https://picsum.photos/seed/swiss/800/600",
+      "imageHint": "swiss alps"
+    },
+    {
+      "id": "paris",
+      "description": "Paris eiffel tower evening",
+      "imageUrl": "https://picsum.photos/seed/paris/800/600",
+      "imageHint": "paris tower"
+    },
+    {
+      "id": "dubai",
+      "description": "Dubai futuristic skyline",
+      "imageUrl": "https://picsum.photos/seed/dubai/800/600",
+      "imageHint": "dubai skyline"
+    },
+    {
+      "id": "maldives",
+      "description": "Maldives overwater villas",
+      "imageUrl": "https://picsum.photos/seed/maldives/800/600",
+      "imageHint": "maldives resort"
+    },
+    {
+      "id": "tokyo",
+      "description": "Tokyo shibuya crossing neon",
+      "imageUrl": "https://picsum.photos/seed/tokyo/800/600",
+      "imageHint": "tokyo neon"
+    },
+    {
+      "id": "newyork",
+      "description": "New York times square",
+      "imageUrl": "https://picsum.photos/seed/ny/800/600",
+      "imageHint": "new york"
+    },
+    {
+      "id": "avatar-user",
+      "description": "Traveler profile avatar",
+      "imageUrl": "https://picsum.photos/seed/user/100/100",
+      "imageHint": "person profile"
+    }
+  ]
+}
